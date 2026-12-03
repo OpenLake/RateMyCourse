@@ -15,6 +15,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/lib/supabase";
 import { enhancedSanitizeContent } from "@/lib/anonymization";
+import { analyzeSentiment } from "@/lib/sentiment";
 import toast from "react-hot-toast";
 import { useAuth } from "@/contexts/AuthContext";
 
@@ -74,10 +75,12 @@ export default function AddReviewButton({ courseId }: AddReviewButtonProps) {
 
       if (existingReview) {
         // Update existing review with comment
+        const sanitizedComment = review.comment ? enhancedSanitizeContent(review.comment) : null;
         const { error: updateError } = await supabase
           .from("reviews")
           .update({
-            comment: review.comment ? enhancedSanitizeContent(review.comment) : null,
+            comment: sanitizedComment,
+            sentiment_label: sanitizedComment ? analyzeSentiment(sanitizedComment).label : null,
             updated_at: new Date().toISOString(),
           })
           .eq("id", existingReview.id);
