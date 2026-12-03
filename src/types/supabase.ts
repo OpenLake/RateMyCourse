@@ -154,6 +154,7 @@ export interface Database {
           target_type: 'course' | 'professor'
           rating_value: number
           comment: string | null
+          sentiment_label: 'positive' | 'negative' | 'neutral' | null
           votes: number
           is_flagged: boolean
           created_at: string
@@ -171,6 +172,7 @@ export interface Database {
           target_type: 'course' | 'professor'
           rating_value: number
           comment?: string | null
+          sentiment_label?: 'positive' | 'negative' | 'neutral' | null
           votes?: number
           is_flagged?: boolean
           created_at?: string
@@ -188,6 +190,7 @@ export interface Database {
           target_type?: 'course' | 'professor'
           rating_value?: number
           comment?: string | null
+          sentiment_label?: 'positive' | 'negative' | 'neutral' | null
           votes?: number
           is_flagged?: boolean
           created_at?: string

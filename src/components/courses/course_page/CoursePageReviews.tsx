@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import AddReviewButton from "../AddReviewButton";
 import { ChevronRight, ChevronDown } from "lucide-react";
 import { supabase } from "@/lib/supabase";
+import SentimentBadge from "@/components/common/SentimentBadge";
 
 interface CoursePageReviewsProps {
   id: string | null; // Course UUID
@@ -31,9 +32,12 @@ const CourseReviewItem = ({ review }: { review: any }) => {
         <h4 className="font-medium text-sm text-gray-900 dark:text-gray-100">
           {getAnonymousName(review.anonymous_id)}
         </h4>
-        <span className="text-xs text-gray-500 dark:text-gray-400">
-          {formattedDate}
-        </span>
+        <div className="flex items-center gap-2">
+          <span className="text-xs text-gray-500 dark:text-gray-400">
+            {formattedDate}
+          </span>
+          <SentimentBadge label={review.sentiment_label} />
+        </div>
       </div>
       <p className="text-xs text-gray-700 dark:text-gray-300">
         {review.comment || "No comment provided."}
@@ -66,6 +70,7 @@ const CoursePageReviews = ({ id, reviewCount }: CoursePageReviewsProps) => {
           id,
           anonymous_id,
           comment,
+          sentiment_label,
           created_at
         `)
         .eq("target_id", targetId)
