@@ -1,0 +1,143 @@
+{
+  "version": "2026-10",
+  "rules": [
+    {
+      "id": "btech-min-credits",
+      "category": "graduation",
+      "title": "Minimum BTech Credit Requirements",
+      "summary": "Minimum 144 graded credits plus 12 non-graded core (NC) units: IC 40.5, PL 3-7, PC 46.5-57.5, PE 21-25, OE 15, LA 10, NC 12 units.",
+      "parameters": {
+        "minCredits": 144,
+        "nonGradedUnits": 12,
+        "IC": 40.5,
+        "OE": 15,
+        "LA": 10
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "3.1 BTech Program",
+        "page": 15
+      },
+      "verified": true
+    },
+    {
+      "id": "course-levels",
+      "category": "eligibility",
+      "title": "Course Level Eligibility",
+      "summary": "100-400 are UG courses. 500-600 level courses may be opened to 3rd and final year BTech students as electives only. 700-level courses may be opened to final year BTech students as electives only.",
+      "parameters": {
+        "500_600_minYear": 3,
+        "700_minYear": 4
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.2 Course numbering scheme (Table 4)",
+        "page": 10
+      },
+      "verified": true
+    },
+    {
+      "id": "mooc-limit",
+      "category": "credits",
+      "title": "MOOC / NPTEL Credit Limit",
+      "summary": "V-type special topics / NPTEL courses (1-2 credits, >= 1 month) can be taken by BTech students up to a maximum of 6 credits during the entire program.",
+      "parameters": {
+        "maxMoocCredits": 6
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.2 Course numbering scheme (Table 3)",
+        "page": 10
+      },
+      "verified": true
+    },
+    {
+      "id": "prerequisite-rule",
+      "category": "prerequisites",
+      "title": "Pre-requisite Clearance",
+      "summary": "A pre-requisite must be cleared before registering for the dependent course; an F grade does not clear it. Equivalent courses or concurrent registration apply only where explicitly stated.",
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.4 Pre-requisite(s)",
+        "page": 11
+      },
+      "verified": true
+    },
+    {
+      "id": "overlap-limit",
+      "category": "overlap",
+      "title": "Course Overlap Limit (25%)",
+      "summary": "No credit is awarded for a course having more than 25% content overlap with a course already credited.",
+      "parameters": {
+        "maxOverlapPercent": 25
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.5 Overlapping/Equivalent Courses",
+        "page": 11
+      },
+      "verified": true
+    },
+    {
+      "id": "semester-load",
+      "category": "load",
+      "title": "Semester Credit Load & Overload/Underload",
+      "summary": "Nominal load as per curriculum. Overload or underload permitted only from semester 3 onwards (15-21 credits with DUGC permission case by case; semester 8 may go down to 9 credits).",
+      "parameters": {
+        "minCredits": 15,
+        "maxCredits": 21,
+        "sem8MinCredits": 9,
+        "allowedFromSem": 3
+      },
+      "citation": {
+        "document": "ug_manual.pdf",
+        "section": "Registration / Credit Load",
+        "page": null
+      },
+      "verified": false,
+      "note": "Pending verification against ug_manual.pdf once added to data/planner/sources/."
+    },
+    {
+      "id": "backlog-repeat",
+      "category": "backlog",
+      "title": "Failed Course Repeat / Replacement",
+      "summary": "A failed core (IC/PL/PC) course must be repeated. A failed PE or OE may be replaced by another course in the same category.",
+      "citation": {
+        "document": "ug_manual.pdf",
+        "section": "Backlog / Repeat Rules",
+        "page": null
+      },
+      "verified": false,
+      "note": "Pending verification against ug_manual.pdf once added to data/planner/sources/."
+    },
+    {
+      "id": "no-clash",
+      "category": "timetable",
+      "title": "No Timetable Clash",
+      "summary": "Student registration must have zero timetable clashes across lecture, tutorial, and lab slots.",
+      "citation": {
+        "document": "ug_manual.pdf",
+        "section": "Course Registration",
+        "page": null
+      },
+      "verified": false,
+      "note": "Pending verification against ug_manual.pdf once added to data/planner/sources/."
+    },
+    {
+      "id": "audit-limit",
+      "category": "credits",
+      "title": "Audit Credit Limit",
+      "summary": "At most 3 audit credits may be taken per semester.",
+      "parameters": {
+        "maxAuditCreditsPerSemester": 3
+      },
+      "citation": {
+        "document": "ug_manual.pdf",
+        "section": "Audit Courses",
+        "page": null
+      },
+      "verified": false,
+      "note": "Pending verification against ug_manual.pdf once added to data/planner/sources/."
+    }
+  ]
+}

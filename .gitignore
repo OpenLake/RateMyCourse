@@ -5,3 +5,7 @@ serviceAccountKey.json
 .next
 /scripts/venv
 .envtsconfig.tsbuildinfo
+tsconfig.tsbuildinfo
+data/List of courses*.pdf
+data/*List*.pdf
+data/planner/sources/*List*.pdf
