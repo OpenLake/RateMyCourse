@@ -1,0 +1,86 @@
+{
+  "version": "2026-10",
+  "rules": [
+    {
+      "id": "btech-min-credits",
+      "category": "graduation",
+      "title": "Minimum BTech Credits",
+      "summary": "144 graded credits + 12 non-graded units (IC 40.5, OE 15, LA 10).",
+      "parameters": {
+        "minCredits": 144,
+        "nonGradedUnits": 12
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "3.1",
+        "page": 15
+      },
+      "verified": true
+    },
+    {
+      "id": "course-levels",
+      "category": "eligibility",
+      "title": "Course Level Eligibility",
+      "summary": "500/600-level open to 3rd/4th year BTech as electives; 700-level to final year only.",
+      "parameters": {
+        "500_600_minYear": 3,
+        "700_minYear": 4
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.2 Table 4",
+        "page": 10
+      },
+      "verified": true
+    },
+    {
+      "id": "overlap-limit",
+      "category": "overlap",
+      "title": "25% Overlap Limit",
+      "summary": "No credit if >25% overlap with an already-credited course.",
+      "parameters": {
+        "maxOverlapPercent": 25
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.5",
+        "page": 11
+      },
+      "verified": true
+    },
+    {
+      "id": "semester-load",
+      "category": "load",
+      "title": "Semester Credit Load",
+      "summary": "15-21 credits from Sem 3 with DUGC approval (Sem 8 min 9).",
+      "parameters": {
+        "minCredits": 15,
+        "maxCredits": 21,
+        "sem8MinCredits": 9,
+        "allowedFromSem": 3
+      },
+      "citation": {
+        "document": "ug_manual.pdf",
+        "section": "Credit Load",
+        "page": null
+      },
+      "verified": false
+    },
+    {
+      "id": "mooc-audit-limits",
+      "category": "credits",
+      "title": "MOOC & Audit Limits",
+      "summary": "Max 6 MOOC credits over programme; max 3 audit credits per semester.",
+      "parameters": {
+        "maxMoocCredits": 6,
+        "maxAuditCreditsPerSemester": 3
+      },
+      "citation": {
+        "document": "courses_of_study.pdf",
+        "section": "2.1.2 Table 3",
+        "page": 10
+      },
+      "verified": true
+    }
+  ]
+}

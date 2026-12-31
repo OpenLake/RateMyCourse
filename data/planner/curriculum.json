@@ -1,0 +1,2635 @@
+{
+  "version": "2026-10",
+  "source": {
+    "document": "courses_of_study.pdf",
+    "applicableFromBatch": "2023 onwards"
+  },
+  "branches": {
+    "CSE": {
+      "code": "CSE",
+      "name": "Computer Science and Engineering",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        21,
+        22
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 4,
+        "PC": 52,
+        "PE": 22.5,
+        "OE": 15,
+        "LA": 10,
+        "NC": 12
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102 / PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102 / CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 19,
+          "compulsory": [
+            {
+              "code": "MAL403",
+              "name": "Probability and Statistics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PL"
+            },
+            {
+              "code": "CSL201",
+              "name": "Discrete Mathematics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL202",
+              "name": "Data Structures",
+              "ltp": "2-1-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSP203",
+              "name": "Software Tool & Technologies Lab",
+              "ltp": "1-0-4",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "4": {
+          "nominalCredits": 17,
+          "compulsory": [
+            {
+              "code": "CSL251",
+              "name": "Computer Organization and Architecture",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL252",
+              "name": "Design and Analysis of Algorithms",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL253",
+              "name": "Theory of Computation",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 4
+            }
+          ]
+        },
+        "5": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL301",
+              "name": "Operating Systems",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL302",
+              "name": "Compiler Design",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL303",
+              "name": "Database Management Systems",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL304",
+              "name": "Artificial Intelligence",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "PC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL351",
+              "name": "Computer Networks",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "CSP352",
+              "name": "AI-Augmented Software Development",
+              "ltp": "1-0-4",
+              "credits": 3,
+              "category": "PC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 3,
+              "placeholderCode": "CSLXXX"
+            },
+            {
+              "category": "OE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "CSQ401*",
+              "name": "BTech Project-I",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "PC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 8.5,
+              "placeholderCode": "CSLXXX"
+            },
+            {
+              "category": "OE",
+              "credits": 6
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 11
+            },
+            {
+              "category": "OE",
+              "credits": 6,
+              "placeholderCode": "CSLXXX"
+            }
+          ]
+        }
+      }
+    },
+    "DSAI": {
+      "code": "DSAI",
+      "name": "Data Science and Artificial Intelligence",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        23,
+        24
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 4,
+        "PC": 51.5,
+        "PE": 23,
+        "OE": 15,
+        "LA": 10,
+        "NC": 0
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102 / PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102 / CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 19,
+          "compulsory": [
+            {
+              "code": "MAL403",
+              "name": "Probability and Statistics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PL"
+            },
+            {
+              "code": "CSL201",
+              "name": "Discrete Mathematics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "CSL202",
+              "name": "Data Structures",
+              "ltp": "2-1-2",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "DSL201",
+              "name": "Mathematical Foundations for Data Science",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "4": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL251",
+              "name": "Computer Organization and Architecture",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CSL252",
+              "name": "Design and Analysis of Algorithms",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "DSL251",
+              "name": "Data Analytics and Visualization",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "DSP252",
+              "name": "Data Analytics and Visualization Lab",
+              "ltp": "0-0-2",
+              "credits": 1,
+              "category": "PC"
+            },
+            {
+              "code": "DSL253",
+              "name": "Statistical Programming",
+              "ltp": "1-0-2",
+              "credits": 2,
+              "category": "IC"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 3
+            }
+          ]
+        },
+        "5": {
+          "nominalCredits": 18.5,
+          "compulsory": [
+            {
+              "code": "DSP301",
+              "name": "AI and ML Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "CSL303",
+              "name": "Database Management Systems",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CSL304",
+              "name": "Artificial Intelligence",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 7
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "DSL351",
+              "name": "Bigdata Analytics",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "DSP352",
+              "name": "Big Data Analytics Lab",
+              "ltp": "0-0-2",
+              "credits": 1,
+              "category": "PC"
+            },
+            {
+              "code": "DSL353",
+              "name": "Information Security",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "DSQ401",
+              "name": "BTech Project-I",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "CSP352",
+              "name": "AI-Augmented Software Development",
+              "ltp": "1-0-4",
+              "credits": 3,
+              "category": "PC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 11
+            },
+            {
+              "category": "OE",
+              "credits": 6
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 5
+            },
+            {
+              "category": "OE",
+              "credits": 9
+            },
+            {
+              "category": "LA",
+              "credits": 3
+            }
+          ]
+        }
+      }
+    },
+    "EE": {
+      "code": "EE",
+      "name": "Electrical Engineering",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        25,
+        26
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 3,
+        "PC": 51.5,
+        "PE": 24,
+        "OE": 15,
+        "LA": 10,
+        "NC": 0
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102/ PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102 / CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "2-0-0",
+              "credits": 2,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "EEL201",
+              "name": "Circuit and System",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "EEL202",
+              "name": "Analog Circuits",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "EEL203",
+              "name": "Digital Circuits",
+              "ltp": "2-0-0",
+              "credits": 2,
+              "category": "PC"
+            },
+            {
+              "code": "EEL204",
+              "name": "Engineering Electromagnetics",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MAL403",
+              "name": "Probability and Statistics",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": []
+        },
+        "4": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "EEL205",
+              "name": "Control Systems",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "EEL206",
+              "name": "Electrical Machines-I",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL207",
+              "name": "Power System Analysis",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL208",
+              "name": "Sensors and Instrumentation",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEP209",
+              "name": "Device and Circuit Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "PC"
+            },
+            {
+              "code": "EEP210",
+              "name": "Digital Electronics Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "5": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "EEL301",
+              "name": "Electrical Machines-II",
+              "ltp": "2-0-0",
+              "credits": 2,
+              "category": "IC"
+            },
+            {
+              "code": "EEL302",
+              "name": "Digital Control",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "EEL303",
+              "name": "Power Electronics",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEP304",
+              "name": "Sensor Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "EEP305",
+              "name": "Power System Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "OE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 3
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "EEP306",
+              "name": "Machines Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "EEP307",
+              "name": "Instrumentation Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "EEP308",
+              "name": "Control Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "EEP309",
+              "name": "Power electronics Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 6
+            },
+            {
+              "category": "OE",
+              "credits": 3
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "EEQ401",
+              "name": "Minor Project",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 9,
+              "placeholderCode": "EELXXX"
+            },
+            {
+              "category": "OE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 4
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 9,
+              "placeholderCode": "EELXXX"
+            },
+            {
+              "category": "OE",
+              "credits": 6
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        }
+      }
+    },
+    "ECE": {
+      "code": "ECE",
+      "name": "Electronics and Communication Engineering",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        27,
+        28
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 4,
+        "PC": 53.5,
+        "PE": 21,
+        "OE": 15,
+        "LA": 10,
+        "NC": 0
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102/ PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102 / CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "2-0-0",
+              "credits": 2,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 19,
+          "compulsory": [
+            {
+              "code": "ECL201",
+              "name": "Digital Design",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "ECL202",
+              "name": "Signals and Systems",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PL"
+            },
+            {
+              "code": "ECL203",
+              "name": "Introduction to Electronics",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "ECL204",
+              "name": "Network Theory",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MAL403",
+              "name": "Probability and Statistics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PL"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "4": {
+          "nominalCredits": 19,
+          "compulsory": [
+            {
+              "code": "ECL211",
+              "name": "Microcontroller and Embedded Systems",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "ECL212",
+              "name": "Digital Signal Processing",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "ECL213",
+              "name": "Communication Systems",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "ECL214",
+              "name": "Solid State Devices",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "ECP211",
+              "name": "Microcontroller and Embedded Systems Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "ECP212",
+              "name": "Digital Signal Processing lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 3
+            }
+          ]
+        },
+        "5": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "ECL301",
+              "name": "Digital Communication",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "ECL302",
+              "name": "Electromagnetic Theory",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "ECL303",
+              "name": "Control System Engineering",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "ECL304",
+              "name": "Analog Electronic Circuits",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "ECP304",
+              "name": "Analog Electronics Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "ECP301",
+              "name": "Communication Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "ECP305",
+              "name": "Digital Electronics Lab",
+              "ltp": "0-0-2",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "ECL311",
+              "name": "VLSI Technology",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "ECL312",
+              "name": "FPGA for Digital Design",
+              "ltp": "2-0-2",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "ECP306",
+              "name": "Device Fabrication and VLSI Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 6,
+              "placeholderCode": "ECLXXX"
+            },
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 18,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 3
+            },
+            {
+              "category": "PE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 3
+            },
+            {
+              "category": "OE",
+              "credits": 9
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 15,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 6
+            },
+            {
+              "category": "PE",
+              "credits": 3
+            },
+            {
+              "category": "OE",
+              "credits": 6
+            }
+          ]
+        }
+      }
+    },
+    "MSME": {
+      "code": "MSME",
+      "name": "Materials Science and Metallurgical Engineering",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        29,
+        30
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 3,
+        "PC": 51.5,
+        "PE": 24,
+        "OE": 15,
+        "LA": 10,
+        "NC": 0
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102/PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102 / CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "2-0-0",
+              "credits": 2,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "MML201",
+              "name": "Thermodynamics of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MML202",
+              "name": "Structure of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PL"
+            },
+            {
+              "code": "MEL251",
+              "name": "Casting, Forming and Welding",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PL"
+            },
+            {
+              "code": "MML204",
+              "name": "Properties and phase transformation of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MML205",
+              "name": "Principles of Extractive metallurgy",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1,
+              "placeholderCode": "LALXXX"
+            }
+          ]
+        },
+        "4": {
+          "nominalCredits": 18.5,
+          "compulsory": [
+            {
+              "code": "MML251",
+              "name": "Physical Properties of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MML252",
+              "name": "Materials Characterization- Scattering and Imaging",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MML253",
+              "name": "Computational Materials Science and Engineering",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MML254",
+              "name": "Mechanical behavior of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MMP251",
+              "name": "Chemical synthesis and characterization lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "MML203",
+              "name": "Chemical Synthesis of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1,
+              "placeholderCode": "LALXXX"
+            }
+          ]
+        },
+        "5": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "MML301",
+              "name": "Materials Characterization \u2013 spectroscopy and other analytical tools",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MML302",
+              "name": "Iron making And Steelmaking",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MML303",
+              "name": "Polymeric Materials and Engineering",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MMP301",
+              "name": "Computational Materials Science and Engineering lab",
+              "ltp": "0-0-2",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "MMP302",
+              "name": "Industrial exposure to metals processing",
+              "ltp": "0-0-2",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "MMP303",
+              "name": "Metallurgical/Metallog raphy Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 18.5,
+          "compulsory": [
+            {
+              "code": "MML351",
+              "name": "Technologies of Thin-film Fabrication",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MML401",
+              "name": "Environmental Degradation of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "PL"
+            },
+            {
+              "code": "MMP401",
+              "name": "Thin film fabrication and characterization Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "PL"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 3
+            },
+            {
+              "category": "OE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 3
+            },
+            {
+              "category": "PE",
+              "credits": 6
+            },
+            {
+              "category": "OE",
+              "credits": 6
+            },
+            {
+              "category": "LA",
+              "credits": 2,
+              "placeholderCode": "LALXXX"
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 9
+            },
+            {
+              "category": "OE",
+              "credits": 6
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        }
+      }
+    },
+    "ME": {
+      "code": "ME",
+      "name": "Mechanical Engineering",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        31,
+        32
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 6,
+        "PC": 48.5,
+        "PE": 24,
+        "OE": 15,
+        "LA": 10,
+        "NC": 12
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102/ PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102/ CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "MEL231",
+              "name": "Engineering Mechanics",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MEL211",
+              "name": "Thermodynamics",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MML204",
+              "name": "Properties and phase transformation of Materials",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PL"
+            },
+            {
+              "code": "MEL251",
+              "name": "Casting, forming & Welding",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 4
+            }
+          ]
+        },
+        "4": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "MEL232",
+              "name": "Mechanics of Solids",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MEL214",
+              "name": "Applied Thermal Engineering",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MEL212",
+              "name": "Fluid Mechanics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "MEL252",
+              "name": "Fundamentals of Industrial Engineering",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1
+            },
+            {
+              "category": "OE",
+              "credits": 3
+            }
+          ]
+        },
+        "5": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "MEL333",
+              "name": "Design of Machine Elements",
+              "ltp": "3-0.5-0",
+              "credits": 3.5,
+              "category": "IC"
+            },
+            {
+              "code": "MEL313",
+              "name": "Heat and Mass Transfer",
+              "ltp": "3-0.5-0",
+              "credits": 3.5,
+              "category": "IC"
+            },
+            {
+              "code": "MEL351",
+              "name": "Machining and Machine Tools",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MEP381",
+              "name": "Manufacturing and Metrology Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "MEP371",
+              "name": "Thermal and Fluid Engineering Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE/OE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "MEL334",
+              "name": "Theory of Mechanisms and Machines",
+              "ltp": "3-0.5-0",
+              "credits": 3.5,
+              "category": "IC"
+            },
+            {
+              "code": "EEL208",
+              "name": "Sensors and Instrumentation",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PC"
+            },
+            {
+              "code": "MEL304",
+              "name": "Applied Numerical Methods",
+              "ltp": "3-0-1",
+              "credits": 3.5,
+              "category": "IC"
+            },
+            {
+              "code": "MEP302",
+              "name": "Engineering and Machine Drawing",
+              "ltp": "0-0-4",
+              "credits": 2,
+              "category": "IC"
+            },
+            {
+              "code": "MEP376",
+              "name": "Solid Mechanics and Dynamics Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 18,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 6
+            },
+            {
+              "category": "PE/OE",
+              "credits": 12
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE/OE",
+              "credits": 15
+            },
+            {
+              "category": "LA",
+              "credits": 2
+            }
+          ]
+        }
+      }
+    },
+    "MT": {
+      "code": "MT",
+      "name": "Mechatronics Engineering",
+      "minCredits": 144,
+      "nonGradedUnits": 12,
+      "sourcePages": [
+        33,
+        34
+      ],
+      "categoryRequirements": {
+        "IC": 40.5,
+        "PL": 7,
+        "PC": 46.5,
+        "PE": 25,
+        "OE": 15,
+        "LA": 10,
+        "NC": 12
+      },
+      "semesters": {
+        "1": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "CSL100",
+              "name": "Introduction to programming",
+              "ltp": "2-1-3",
+              "credits": 4.5,
+              "category": "IC"
+            },
+            {
+              "code": "CYP102",
+              "rawCode": "CYP102/ PHP102",
+              "name": "Chemistry lab/ Physics lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "CYP102",
+                "PHP102"
+              ]
+            },
+            {
+              "code": "MAL100",
+              "name": "Mathematics-I",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL100",
+              "name": "Applied Chemistry",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "PHL101",
+              "name": "Physics for Engineers",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "CYL101",
+              "name": "Environmental Science",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            },
+            {
+              "code": "NCN100",
+              "name": "Practices for Comprehensive wellbeing",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "2": {
+          "nominalCredits": 19.5,
+          "compulsory": [
+            {
+              "code": "MEP102",
+              "name": "Digital fabrication",
+              "ltp": "1-0.5-3",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL101",
+              "name": "Basic Electrical Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "PHP102",
+              "rawCode": "PHP102/ CYP102",
+              "name": "Physics lab/ Chemistry lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC",
+              "alternatives": [
+                "PHP102",
+                "CYP102"
+              ]
+            },
+            {
+              "code": "MAL101",
+              "name": "Mathematics-II",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "ECL101",
+              "name": "Basic Electronics Engineering",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "BML101",
+              "name": "Biology for Engineers",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "LAN103",
+              "name": "Professional Ethics",
+              "ltp": "X-X-X",
+              "credits": 0,
+              "category": "NC"
+            }
+          ],
+          "electives": []
+        },
+        "3": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "EEL201",
+              "rawCode": "EEL201/MTL203",
+              "name": "Circuit and System",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC",
+              "alternatives": [
+                "EEL201",
+                "MTL203"
+              ]
+            },
+            {
+              "code": "MEL231",
+              "name": "Engineering Mechanics",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MTL201",
+              "name": "Fluid Power System",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "MAL403",
+              "name": "Probability and statistics",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PL"
+            },
+            {
+              "code": "LAL100",
+              "name": "Introduction to Communication Skills",
+              "ltp": "1-1-0",
+              "credits": 2,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "4": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "EEL205",
+              "name": "Control Systems",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "PC"
+            },
+            {
+              "code": "MEL232",
+              "name": "Mechanics of Solids",
+              "ltp": "2-1-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "MEL334",
+              "name": "Theory of Mechanisms and Machine",
+              "ltp": "3-0.5-0",
+              "credits": 3.5,
+              "category": "IC"
+            },
+            {
+              "code": "MTL202",
+              "name": "Industry 4.0",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "EEL208",
+              "name": "Sensors and Instrumentation",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "PL"
+            },
+            {
+              "code": "LAL101",
+              "name": "Introduction to Finance",
+              "ltp": "1-0-0",
+              "credits": 1,
+              "category": "IC"
+            }
+          ],
+          "electives": []
+        },
+        "5": {
+          "nominalCredits": 18.5,
+          "compulsory": [
+            {
+              "code": "MEL333",
+              "name": "Design of Machine Elements",
+              "ltp": "3-0.5-0",
+              "credits": 3.5,
+              "category": "IC"
+            },
+            {
+              "code": "EEL302",
+              "name": "Digital Control",
+              "ltp": "3-1-0",
+              "credits": 4,
+              "category": "IC"
+            },
+            {
+              "code": "MTL301",
+              "name": "Fundamental of Robotics",
+              "ltp": "3-0-0",
+              "credits": 3,
+              "category": "IC"
+            },
+            {
+              "code": "CSL304",
+              "name": "Artificial Intelligence",
+              "ltp": "3-0-2",
+              "credits": 4,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "OE",
+              "credits": 3
+            },
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        },
+        "6": {
+          "nominalCredits": 18,
+          "compulsory": [
+            {
+              "code": "MTP302",
+              "name": "Mechatronics Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "MTP301",
+              "name": "Mechanism Lab",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            },
+            {
+              "code": "UGQ301",
+              "name": "Interdisciplinary Undergraduate Project",
+              "ltp": "0-0-6",
+              "credits": 3,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 9
+            },
+            {
+              "category": "LA",
+              "credits": 3
+            }
+          ]
+        },
+        "7": {
+          "nominalCredits": 17.5,
+          "compulsory": [
+            {
+              "code": "MTQ401",
+              "name": "Minor Project",
+              "ltp": "0-0-3",
+              "credits": 1.5,
+              "category": "IC"
+            }
+          ],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 12
+            },
+            {
+              "category": "LA",
+              "credits": 4
+            }
+          ]
+        },
+        "8": {
+          "nominalCredits": 17,
+          "compulsory": [],
+          "electives": [
+            {
+              "category": "PE",
+              "credits": 4
+            },
+            {
+              "category": "OE",
+              "credits": 12
+            },
+            {
+              "category": "LA",
+              "credits": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}
