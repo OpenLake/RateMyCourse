@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IIT Bhilai Academic Rules",
+  "type": "object",
+  "required": ["version", "rules"],
+  "properties": {
+    "version": { "type": "string" },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "title", "summary", "citation", "verified"],
+        "properties": {
+          "id": { "type": "string" },
+          "category": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "parameters": { "type": "object" },
+          "citation": {
+            "type": "object",
+            "required": ["document", "section", "page"],
+            "properties": {
+              "document": { "type": "string" },
+              "section": { "type": "string" },
+              "page": { "type": ["integer", "string", "null"] }
+            }
+          },
+          "verified": { "type": "boolean" },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}
