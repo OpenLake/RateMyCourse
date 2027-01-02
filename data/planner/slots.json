@@ -1,0 +1,611 @@
+{
+  "version": "2026-10",
+  "source": {
+    "document": "common_time_table.pdf",
+    "page": 1
+  },
+  "periods": [
+    {
+      "id": "P1",
+      "start": "08:30",
+      "end": "09:25",
+      "minutes": 55
+    },
+    {
+      "id": "P2",
+      "start": "09:30",
+      "end": "10:25",
+      "minutes": 55
+    },
+    {
+      "id": "P3",
+      "start": "10:30",
+      "end": "11:25",
+      "minutes": 55
+    },
+    {
+      "id": "P4",
+      "start": "11:30",
+      "end": "12:25",
+      "minutes": 55
+    },
+    {
+      "id": "P5",
+      "start": "12:30",
+      "end": "13:25",
+      "minutes": 55
+    },
+    {
+      "id": "P6",
+      "start": "14:30",
+      "end": "15:25",
+      "minutes": 55
+    },
+    {
+      "id": "P7",
+      "start": "15:30",
+      "end": "16:25",
+      "minutes": 55
+    },
+    {
+      "id": "P8",
+      "start": "16:30",
+      "end": "17:25",
+      "minutes": 55
+    }
+  ],
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "grid": {
+    "Mon": {
+      "theory": {
+        "P1": "A",
+        "P2": "B",
+        "P3": "C",
+        "P4": "E",
+        "P5": "G",
+        "P6": "K",
+        "P7": "L",
+        "P8": "I"
+      },
+      "morningLab": {
+        "slot": "N",
+        "periods": [
+          "P2",
+          "P3",
+          "P4"
+        ]
+      },
+      "afternoonLab": {
+        "slot": "O",
+        "periods": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    "Tue": {
+      "theory": {
+        "P1": "B",
+        "P2": "D",
+        "P3": "C",
+        "P4": "X",
+        "P5": "H",
+        "P6": "L",
+        "P7": "J",
+        "P8": "M"
+      },
+      "morningLab": {
+        "slot": "V",
+        "periods": [
+          "P2",
+          "P3",
+          "P4"
+        ]
+      },
+      "afternoonLab": {
+        "slot": "W",
+        "periods": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    "Wed": {
+      "theory": {
+        "P1": "E",
+        "P2": "A",
+        "P3": "D",
+        "P4": "F",
+        "P5": "G",
+        "P6": "K",
+        "P7": "M",
+        "P8": "I"
+      },
+      "morningLab": {
+        "slot": "P",
+        "periods": [
+          "P2",
+          "P3",
+          "P4"
+        ]
+      },
+      "afternoonLab": {
+        "slot": "Q",
+        "periods": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    "Thu": {
+      "theory": {
+        "P1": "F",
+        "P2": "B",
+        "P3": "C",
+        "P4": "E",
+        "P5": "H",
+        "P6": "L",
+        "P7": "M",
+        "P8": "J"
+      },
+      "morningLab": {
+        "slot": "R",
+        "periods": [
+          "P2",
+          "P3",
+          "P4"
+        ]
+      },
+      "afternoonLab": {
+        "slot": "S",
+        "periods": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    },
+    "Fri": {
+      "theory": {
+        "P1": "G",
+        "P2": "A",
+        "P3": "D",
+        "P4": "F",
+        "P5": "H",
+        "P6": "K",
+        "P7": "J",
+        "P8": "I"
+      },
+      "morningLab": {
+        "slot": "T",
+        "periods": [
+          "P2",
+          "P3",
+          "P4"
+        ]
+      },
+      "afternoonLab": {
+        "slot": "U",
+        "periods": [
+          "P6",
+          "P7",
+          "P8"
+        ]
+      }
+    }
+  },
+  "slotOccurrences": {
+    "A": [
+      {
+        "day": "Mon",
+        "period": "P1",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P2",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P2",
+        "index": 3
+      }
+    ],
+    "B": [
+      {
+        "day": "Mon",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Tue",
+        "period": "P1",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P2",
+        "index": 3
+      }
+    ],
+    "C": [
+      {
+        "day": "Mon",
+        "period": "P3",
+        "index": 1
+      },
+      {
+        "day": "Tue",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P3",
+        "index": 3
+      }
+    ],
+    "D": [
+      {
+        "day": "Tue",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P3",
+        "index": 3
+      }
+    ],
+    "E": [
+      {
+        "day": "Mon",
+        "period": "P4",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P1",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "F": [
+      {
+        "day": "Wed",
+        "period": "P4",
+        "index": 1
+      },
+      {
+        "day": "Thu",
+        "period": "P1",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "G": [
+      {
+        "day": "Mon",
+        "period": "P5",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P5",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P1",
+        "index": 3
+      }
+    ],
+    "H": [
+      {
+        "day": "Tue",
+        "period": "P5",
+        "index": 1
+      },
+      {
+        "day": "Thu",
+        "period": "P5",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P5",
+        "index": 3
+      }
+    ],
+    "I": [
+      {
+        "day": "Mon",
+        "period": "P8",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P8",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P8",
+        "index": 3
+      }
+    ],
+    "J": [
+      {
+        "day": "Tue",
+        "period": "P7",
+        "index": 1
+      },
+      {
+        "day": "Thu",
+        "period": "P8",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P7",
+        "index": 3
+      }
+    ],
+    "K": [
+      {
+        "day": "Mon",
+        "period": "P6",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P6",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P6",
+        "index": 3
+      }
+    ],
+    "L": [
+      {
+        "day": "Mon",
+        "period": "P7",
+        "index": 1
+      },
+      {
+        "day": "Tue",
+        "period": "P6",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P6",
+        "index": 3
+      }
+    ],
+    "M": [
+      {
+        "day": "Tue",
+        "period": "P8",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P7",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P7",
+        "index": 3
+      }
+    ],
+    "N": [
+      {
+        "day": "Mon",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Mon",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Mon",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "O": [
+      {
+        "day": "Mon",
+        "period": "P6",
+        "index": 1
+      },
+      {
+        "day": "Mon",
+        "period": "P7",
+        "index": 2
+      },
+      {
+        "day": "Mon",
+        "period": "P8",
+        "index": 3
+      }
+    ],
+    "P": [
+      {
+        "day": "Wed",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Wed",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "Q": [
+      {
+        "day": "Wed",
+        "period": "P6",
+        "index": 1
+      },
+      {
+        "day": "Wed",
+        "period": "P7",
+        "index": 2
+      },
+      {
+        "day": "Wed",
+        "period": "P8",
+        "index": 3
+      }
+    ],
+    "R": [
+      {
+        "day": "Thu",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Thu",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "S": [
+      {
+        "day": "Thu",
+        "period": "P6",
+        "index": 1
+      },
+      {
+        "day": "Thu",
+        "period": "P7",
+        "index": 2
+      },
+      {
+        "day": "Thu",
+        "period": "P8",
+        "index": 3
+      }
+    ],
+    "T": [
+      {
+        "day": "Fri",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Fri",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "U": [
+      {
+        "day": "Fri",
+        "period": "P6",
+        "index": 1
+      },
+      {
+        "day": "Fri",
+        "period": "P7",
+        "index": 2
+      },
+      {
+        "day": "Fri",
+        "period": "P8",
+        "index": 3
+      }
+    ],
+    "V": [
+      {
+        "day": "Tue",
+        "period": "P2",
+        "index": 1
+      },
+      {
+        "day": "Tue",
+        "period": "P3",
+        "index": 2
+      },
+      {
+        "day": "Tue",
+        "period": "P4",
+        "index": 3
+      }
+    ],
+    "W": [
+      {
+        "day": "Tue",
+        "period": "P6",
+        "index": 1
+      },
+      {
+        "day": "Tue",
+        "period": "P7",
+        "index": 2
+      },
+      {
+        "day": "Tue",
+        "period": "P8",
+        "index": 3
+      }
+    ],
+    "X": [
+      {
+        "day": "Tue",
+        "period": "P4",
+        "index": 1
+      }
+    ]
+  },
+  "assumptions": [
+    "Lab-slot digits (e.g. O12, V23) select hours inside the 3-hour lab block. Confirm with DUGC.",
+    "OWQSU indicates alternative lab batches (attend one). Confirm assigned batch with DUGC.",
+    "X is a single 1-hour slot on Tue P4 (11:30-12:25) shown in the timetable grid."
+  ]
+}

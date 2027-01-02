@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IIT Bhilai BTech Curriculum",
+  "type": "object",
+  "required": ["version", "source", "branches"],
+  "properties": {
+    "version": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["document", "applicableFromBatch"],
+      "properties": {
+        "document": { "type": "string" },
+        "applicableFromBatch": { "type": "string" }
+      }
+    },
+    "branches": {
+      "type": "object",
+      "required": ["CSE", "DSAI", "EE", "ECE", "MSME", "ME", "MT"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["code", "name", "minCredits", "nonGradedUnits", "categoryRequirements", "semesters", "sourcePages"],
+        "properties": {
+          "code": { "type": "string" },
+          "name": { "type": "string" },
+          "minCredits": { "type": "number" },
+          "nonGradedUnits": { "type": "number" },
+          "sourcePages": { "type": "array", "items": { "type": "integer" } },
+          "categoryRequirements": {
+            "type": "object",
+            "required": ["IC", "PL", "PC", "PE", "OE", "LA", "NC"],
+            "additionalProperties": { "type": "number" }
+          },
+          "semesters": {
+            "type": "object",
+            "required": ["1", "2", "3", "4", "5", "6", "7", "8"],
+            "additionalProperties": {
+              "type": "object",
+              "required": ["nominalCredits", "compulsory", "electives"],
+              "properties": {
+                "nominalCredits": { "type": "number" },
+                "compulsory": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["code", "name", "ltp", "credits", "category"],
+                    "properties": {
+                      "code": { "type": "string" },
+                      "rawCode": { "type": "string" },
+                      "name": { "type": "string" },
+                      "ltp": { "type": "string" },
+                      "credits": { "type": ["number", "null"] },
+                      "category": { "type": "string", "enum": ["IC", "PL", "PC", "NC", "LA"] },
+                      "alternatives": { "type": "array", "items": { "type": "string" } },
+                      "note": { "type": "string" }
+                    }
+                  }
+                },
+                "electives": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["category", "credits"],
+                    "properties": {
+                      "category": { "type": "string", "enum": ["PE", "OE", "LA", "PE/OE"] },
+                      "credits": { "type": "number" },
+                      "placeholderCode": { "type": "string" },
+                      "note": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
