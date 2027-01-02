@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IIT Bhilai Courses Catalogue",
+  "type": "object",
+  "required": ["version", "source", "courses"],
+  "properties": {
+    "version": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["document"],
+      "properties": {
+        "document": { "type": "string" }
+      }
+    },
+    "courses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "rawCode", "title", "discipline", "level", "typeLetter", "credits", "ltp", "prerequisites", "overlaps", "sourcePage"],
+        "properties": {
+          "code": { "type": "string" },
+          "rawCode": { "type": "string" },
+          "title": { "type": "string" },
+          "discipline": { "type": "string" },
+          "level": { "type": ["integer", "null"] },
+          "typeLetter": { "type": ["string", "null"] },
+          "credits": { "type": ["number", "null"] },
+          "ltp": { "type": ["string", "null"] },
+          "prerequisites": {
+            "type": "object",
+            "required": ["raw", "status", "parsed"],
+            "properties": {
+              "raw": { "type": "string" },
+              "status": { "type": "string", "enum": ["none", "parsed", "manual"] },
+              "parsed": { "type": ["object", "null"] }
+            }
+          },
+          "overlaps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["code", "percentage", "raw"],
+              "properties": {
+                "code": { "type": "string" },
+                "percentage": { "type": ["number", "null"] },
+                "raw": { "type": "string" }
+              }
+            }
+          },
+          "sourcePage": { "type": "integer", "minimum": 1 }
+        }
+      }
+    }
+  }
+}
