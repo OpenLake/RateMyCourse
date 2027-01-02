@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "test": "vitest run",
     "seed": "tsx src/lib/seed.ts"
   },
   "dependencies": {
@@ -88,6 +89,7 @@
     "@types/sentiment": "^5.0.4",
     "dotenv": "^17.0.1",
     "ts-node": "^10.9.2",
-    "tsx": "^4.20.6"
+    "tsx": "^4.20.6",
+    "vitest": "^4.1.12"
   }
 }
